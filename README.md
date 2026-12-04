@@ -19,3 +19,7 @@
 ## Usage
 
 本仓为文档/设计稿集合，无需安装，直接浏览文件即可。
+
+## Skill 封装
+
+仓库根目录带 `SKILL.md`（Agent Skills 格式）：name/description 前言＋用法与输出说明，可直接挂入支持技能的智能体。
