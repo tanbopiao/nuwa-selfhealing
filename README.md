@@ -4,6 +4,7 @@
 
 > 道统算子谱 · 治理层实装 ｜ 归档依据 KL-ZC-006《女娲自愈系统 v1.0》
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 女娲补天 → **双引擎拓扑修复状态机**：
 
 - **应急链环**（一维，临时堵漏）：单层平面圆环拓扑，仅适配线性裂隙，瞬态应急，不可长期稳态；
@@ -44,3 +45,15 @@
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is nuwa-selfhealing?**
+nuwa-selfhealing · 女娲自愈系统 (nuwa-selfhealing) — 女娲补天 → 双引擎拓扑修复状态机：. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
