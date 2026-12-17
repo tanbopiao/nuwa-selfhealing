@@ -19,6 +19,20 @@
 **证据边界**：七维流形、量子场相变为体系宣告（记档不入代码事实）；本地落地的是可编码内核，以上四条回执为证。
 **口径**：「永恒自治」如实表述为可持续、可暂停。
 
+
+## Agent 一键接入
+
+给智能体/Agent 用的最短路径：
+
+```bash
+# 1. 安装
+git clone https://github.com/tanbopiao/nuwa-selfhealing.git && cd nuwa-selfhealing
+
+# 3. 验证（从源码克隆本仓后）
+# 见 README 快速开始
+```
+
+完整自装手册（环境确认 → 安装 → 接入方式 → 验证 → 常见问题）见 **[docs/agent-setup.md](docs/agent-setup.md)**；何时用哪个组件见根目录 `SKILL.md`。
 ## Usage
 
 本仓为文档/设计稿集合，无需安装，直接浏览文件即可。
